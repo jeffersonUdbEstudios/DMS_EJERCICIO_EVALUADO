@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "995220712167",
+    "project_id": "desafio3-a2207",
+    "storage_bucket": "desafio3-a2207.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995220712167:android:814be86bbb55ed2d5ed042",
+        "android_client_info": {
+          "package_name": "com.example.dms_desafio_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCroGaS0s7-1lERJcWMlNmXl7borJiOtkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995220712167:android:a0fc9580d4cfeef55ed042",
+        "android_client_info": {
+          "package_name": "com.example.dms_ejercicio_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCroGaS0s7-1lERJcWMlNmXl7borJiOtkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995220712167:android:42d574173eb7deca5ed042",
+        "android_client_info": {
+          "package_name": "com.example.dsm_desafio_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCroGaS0s7-1lERJcWMlNmXl7borJiOtkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
